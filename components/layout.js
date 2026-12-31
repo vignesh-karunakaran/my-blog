@@ -37,7 +37,7 @@ export default function Layout({ children }) {
         <div className="footer-content">
           <div className="footer-section">
             <p>&copy; {new Date().getFullYear()} Vignesh Karunakaran</p>
-            <p className="footer-tagline">Software Engineer | Frontend Specialist</p>
+            <p className="footer-tagline">Full-stack developer | Frontend Specialist</p>
           </div>
           <div className="footer-section">
             <div className="footer-socials">
